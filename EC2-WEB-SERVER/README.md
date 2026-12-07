@@ -1,1 +1,27 @@
 AWS EC2 Ubuntu Linux Web Server Setup and Hosting – Hands-on Cloud Computing Project.
+
+Project Overview
+
+This project demonstrates how to deploy and host a web application using Amazon EC2 with AWS Linux.
+
+AWS Services Used
+Amazon EC2
+Ubuntu Linux
+Security Groups
+SSH
+
+Project Steps
+Launch an EC2 instance.
+Select Amazon Linux as the operating system.
+Configure instance type and key pair.
+Configure Security Groups (SSH, HTTP, HTTPS).
+Connect to the EC2 instance using SSH.
+Update Amazon linux packages.
+Deploy the web application.
+Access the application using the EC2 Public IP address.
+
+Project Outcome
+Successfully deployed and hosted a web application on AWS EC2 using Ubuntu Linux and Apache Web Server.
+
+Author
+AWS Cloud Computing Practice Project
