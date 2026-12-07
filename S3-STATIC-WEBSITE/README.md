@@ -1,0 +1,1 @@
+Hosting a Static Website on AWS Amazon S3 by creating an S3 bucket, enabling static website hosting, uploading HTML files, configuring public access permissions, and accessing the website through the S3 website endpoint.
