@@ -1,0 +1,27 @@
+WEB SERVER IN AWS LINUX
+
+Step 1: Login on AWS
+
+Step 2: Open EC2
+
+Step 3: Launch Instance
+
+Step 4: Enter "HDFC_SERVER_1" In Name and tags
+
+Step 5: Select "AMAZON LINUX" In Application and OS Images (AMAZON LINUX 2023)
+
+Step 6: Select "64-bit (x86) In Architecture
+
+Step 7: Select Instance type t3.micro
+
+Step 8: Create new key pair hdfc-webserver1-key
+
+Step 9: In Network settings Select Allow SSH Traffic form
+
+Step 10: Set 30 GB In Configure Storage
+
+Step 11: In summary enter 1 number of instance 
+
+Step 12: Launch Instance
+
+Step 13: Connect with browser or terminal app
