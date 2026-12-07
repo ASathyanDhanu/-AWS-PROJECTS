@@ -1,0 +1,34 @@
+WEB SERVER IN UBUNTU LINUX
+
+Step 1: Login on AWS
+
+Step 2: Open EC2
+
+Step 3: Launch Instance
+
+Step 4: Enter "HDFC_SERVER_2" In Name and tags
+
+Step 5: Select "UBUNTU LINUX" In Application and OS Images
+
+Step 6: Select "64-bit (x86) In Architecture
+
+Step 7: Select Instance type t3.micro
+
+Step 8: Create new key pair hdfc-webserver2-key
+
+Step 9: In Network settings Select Allow SSH Traffic form
+
+Step 10: Set 30 GB In Configure Storage
+
+Step 11: In summary enter 1 number of instance 
+
+Step 12: Launch Instance
+
+Final Output
+
+Server name: HDFC_WEBSERVER_2
+Instance ID: i-090e8faa12e837eb6
+
+Step 13:
+Connect Server
+Ubuntu
