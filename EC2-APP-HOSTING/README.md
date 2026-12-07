@@ -1,0 +1,1 @@
+Deploying and hosting a web application on an AWS EC2 instance using Ubuntu Linux. Includes EC2 instance creation, SSH connection, Apache2 (htttpd) and nginx web server installation, security group configuration, and application deployment.
