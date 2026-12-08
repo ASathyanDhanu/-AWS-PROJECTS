@@ -30,6 +30,8 @@ Confirm that the newly created bucket appears in the S3 bucket list.
 
 Project Outcome
 Successfully created an Amazon S3 bucket and explored its basic configuration settings.
+<img width="1068" height="602" alt="Screenshot 2026-11-25 145453" src="https://github.com/user-attachments/assets/fdb8d114-bcb0-41db-a567-808349b63544" />
+
 
 AWS Concepts Learned
 Amazon S3
