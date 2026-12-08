@@ -1,0 +1,59 @@
+EC2 APP/WEB HOSTING
+
+Step 1: Login on AWS
+
+Step 2: Open EC2
+
+Step 3: Launch Instance
+
+Step 4: Enter "DEMO_WEB" In Name and tags
+
+Step 5: Select "UBUNTU LINUX" In Application and OS Images
+
+Step 6: In Amazon Machine Image (AMI) Select
+Ubuntu Server 26.04 LTS (HVM), SSD Volume Type
+
+Step 7: Select "64-bit (x86) In Architecture
+
+Step 8: Select Instance type t3.micro
+
+Step 9: Create new key pair "demo-web-1.1key"
+
+Step 10: In Network settings Select Allow SSH Traffic form, Allow HTTPS traffic from the internet and Allow HTTP traffic from the internet
+
+Step 11: Set 30 GB In Configure Storage
+
+Step 12: In summary enter 1 number of instance 
+
+Step 13: Launch Instance
+
+Step 14: Getting Instance ID: i-07e99b2606297b96e
+User name: ubuntu
+
+Step 15: Connect with terminal by SSH Guidance
+
+IN TERMINAL
+
+Step 1: To change root user by sudo -i
+
+Step 2: Update the machine by enter "apt-get update"
+
+Step 3: Install APACHE2 server by using "apt install apache2 -y"
+
+Step 4: Check status of the server by enter "systemctl status apache2"
+
+Step 5: Copy Source code of website
+
+Step 6: Create var file by using "/var/www/html"
+
+Step 7: Edit index.html by "vi index.html"
+
+Step 8: Change Virtual mode to insert mode by enter "i" Key
+
+Step 9: Press ESC to move advanced mode and enter ":%d" delete the codings
+
+Step 10: Press "i" key to change INSERT MODE and Paste the website codings
+
+Step 11: Press ESC and ":wq" to save and Exit 
+
+Step 12: Copy the public id address 16.179.174.161  and host in the web browser
