@@ -80,13 +80,18 @@ Description: Allows users to access the web server through HTTP.
 
 Step 9: Access Nginx Web Server
 
-Open your browser and enter:
+Step 10: Create var file by using "/var/www/html"
 
-http://YOUR-EC2-PUBLIC-IP
+Step 11: Edit index.html by "vi index.html" and website codings
+
+Step 12: Open your browser and enter public id address (13.XXX.XX.XXX) and host in the web browser
 
 Description: The default Nginx welcome page should appear in your browser.
 
 🎯 Project Outcome
+
+<img width="917" height="541" alt="Screenshot 2026-11-25 095337" src="https://github.com/user-attachments/assets/7b265a33-ad25-40ac-aab2-865cd6a44426" />
+
 
 Successfully installed, configured, and deployed an Nginx Web Server on an AWS EC2 Ubuntu Linux instance.
 
