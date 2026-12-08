@@ -127,3 +127,23 @@ Check internet connections in app server (UBUNTU)
 Step 1: Enter "curl -I https://google.com"
 
 <img width="1341" height="299" alt="image" src="https://github.com/user-attachments/assets/a50db410-129a-4149-90b7-0ea0dd514a70" />
+
+📸 Project Architecture
+
+<img width="1498" height="703" alt="VPC ARCHITECTURE DIA" src="https://github.com/user-attachments/assets/14c092db-d787-475c-b19f-754958a61e34" />
+
+Project Documentation
+
+[VPC.pdf](https://github.com/user-attachments/files/36022584/VPC.pdf)
+
+🎯 Project Outcome
+
+Successfully created and configured a custom AWS VPC with public and private subnets, Internet Gateway, NAT Gateway, route tables, and Security Groups.
+
+📌 COMPLETED TASKS:
+
+Successfully deployed and hosted a web server on Amazon EC2 using Amazon Linux. In that checked the internet connectivity
+Connect the terminal From Web server (Amazon Linux) To App server (Ubuntu Linux) and check internet connectivity as well as.
+
+
+
