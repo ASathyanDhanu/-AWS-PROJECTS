@@ -1,1 +1,0 @@
-Deploying an Nginx Web Server on AWS EC2 using Ubuntu Linux. Includes EC2 instance creation, SSH connectivity, Nginx installation, server configuration, and accessing the default Nginx web page through the public IP address.
