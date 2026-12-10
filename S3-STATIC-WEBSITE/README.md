@@ -45,7 +45,9 @@ Use code with caution.
 ****Step 2**: Enable Static Website Hosting**
 
 • Go to the Properties tab and scroll down to Static website hosting.
+
 • Click Edit, select Enable, and choose Host a static website as the hosting type.
+
 • Specify index.html as the Index document and save changes.
 
 ****Step 3**: Test the Bucket Website Endpoint (Expected 404 Error)**
@@ -76,9 +78,10 @@ Use code with caution.
 
 **Step 9: Refresh the Website Endpoint & Verify**
 
-• Return to your browser tab and refresh the Bucket website endpoint:text
-http://xxxxx2026.s3-website.ap-south-1.amazonaws.com
+• Return to your browser tab and refresh the Bucket website endpoint:text http://xxxxx2026.s3-website.ap-south-1.amazonaws.com
+
 Use code with caution.
+
 • The browser now successfully renders the live webpage (Hello World — This is a simple HTML page.) with an HTTP 200 OK response!
 
 **✅ Project Outcome**
@@ -88,6 +91,7 @@ Use code with caution.
 **💡 Key Takeaways & Best Practices**
 
 • Object URL vs. Bucket Website Endpoint: Direct Object URLs (https://<bucket>.s3.<region>.amazonaws.com/index.html) retrieve individual files via REST API endpoints, whereas Bucket Website Endpoints (http://<bucket>.s3-website.<region>.amazonaws.com) automatically resolve root index documents (index.html) and custom error pages.
+
 • Production Enhancement: Because S3 website endpoints only support HTTP, production workloads should place Amazon CloudFront in front of S3 to enable HTTPS (SSL/TLS), custom domains via Route 53, and global edge caching.
 
 **👤 Author**
