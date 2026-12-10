@@ -13,8 +13,11 @@ This project demonstrates how to create, configure, and verify an Amazon Simple 
 **🛠️ AWS Services Used**
 
 • Amazon S3 (Simple Storage Service): Scalable object storage service used to store and retrieve data from anywhere on the web.
+
 • AWS Management Console: Web-based user interface for provisioning and managing AWS resources.
+
 • AWS CLI (Optional Automation): Command-line interface for creating and configuring S3 buckets programmatically.
+
 
 **🚀 Project Implementation (AWS Management Console)**
 
@@ -68,6 +71,6 @@ This project demonstrates how to create, configure, and verify an Amazon Simple 
 
 • Gained hands-on familiarity with essential S3 security settings (Block Public Access, Object Ownership), data protection options (Bucket Versioning), and AWS CLI automation.
 
-👤 Author
+**👤 Author**
 
 • Sathyah — AWS Cloud & DevOps Hands-On Projects
