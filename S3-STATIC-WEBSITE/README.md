@@ -45,9 +45,8 @@ Step 2: Enable Static Website Hosting
 
 Step 3: Test the Bucket Website Endpoint (Expected 404 Error)
 
-• Copy the generated Bucket website endpoint URL:text
-http://xxxx2026.s3-website.ap-south-1.amazonaws.com
-Use code with caution.
+• Copy the generated Bucket website endpoint URL:text http://xxxx2026.s3-website.ap-south-1.amazonaws.com Use code with caution.
+
 • Open the URL in a browser. At this stage, it returns a 404 Not Found (NoSuchKey) error because index.html has not yet been uploaded to the bucket.
 
 Step 4: Add index.html File
