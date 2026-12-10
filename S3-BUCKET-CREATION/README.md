@@ -6,6 +6,8 @@
 This project demonstrates how to create, configure, and verify an Amazon Simple Storage Service (Amazon S3) bucket using the AWS Management Console (along with equivalent AWS CLI commands). It covers fundamental cloud storage concepts including globally unique bucket naming, region selection, object ownership, public access security controls, and versioning.
 
 🏗️ Architecture Diagram
+<img width="1264" height="843" alt="AWS S3 BUCKET" src="https://github.com/user-attachments/assets/0a74269d-6f64-408f-86ee-9bdf93c9c9d1" />
+
 
 Show Code
 Download diagram SVG
@@ -63,6 +65,8 @@ Step 10: Verify Bucket
 ✅ Project Outcome
 
 • Successfully created and configured an Amazon S3 bucket via the AWS Management Console.
+<img width="1068" height="602" alt="Screenshot 2026-11-25 145453" src="https://github.com/user-attachments/assets/0243c1f6-765f-4617-aa97-4b66091f3d5d" />
+
 • Gained hands-on familiarity with essential S3 security settings (Block Public Access, Object Ownership), data protection options (Bucket Versioning), and AWS CLI automation.
 
 👤 Author
