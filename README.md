@@ -28,6 +28,7 @@ Each project includes:
 | Amazon S3 | Cloud object storage |
 | AWS IAM | Identity and access management |
 | Amazon VPC | Virtual private networking |
+| Amazon MySQL | Databases
 | Ubuntu Linux | Server administration |
 | Nginx | Web server |
 | Apache HTTPD | Web server |
