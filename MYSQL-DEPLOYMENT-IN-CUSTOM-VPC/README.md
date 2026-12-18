@@ -1,4 +1,4 @@
-# 🚀 MySQL Database Deployment in Custom VPC – AWS
+# 🚀 MySQL Database Deployment on EC2 Server with Custom VPC & Security Group
 
 ## 📌 Project Overview
 
