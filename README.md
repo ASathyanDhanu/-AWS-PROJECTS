@@ -52,17 +52,24 @@ Each project includes:
 | [S3 Bucket Creation](./S3-BUCKET-CREATION/) | Creating and configuring an Amazon S3 bucket. |
 | [S3 Static Website Hosting](./S3-STATIC-WEBSITE/) | Hosting a static HTML website using Amazon S3. |
 
-### 3. AWS IAM Projects
+### 3. AWS IAM Project
 
 | Project | Description |
 |---|---|
 | [IAM All Concepts](./IAM-ALL-CONCEPTS/) | Learning and implementing AWS IAM concepts, users, groups, roles, and policies. |
 
-### 4. Amazon VPC Projects
+### 4. Amazon VPC Project
 
 | Project | Description |
 |---|---|
 | [VPC Creation](./VPC-CREATION/) | Creating a custom Amazon VPC and configuring its IPv4 CIDR block. |
+
+### 5. Database Project
+
+| Project | Description |
+| :--- | :--- |
+| [MySQL Deployment in Custom VPC](./MYSQL-DEPLOYMENT-IN-CUSTOM-VPC) | Database Deployment on EC2 Server with Custom VPC & Security Group. |
+
 
 ## 💻 Technologies Used
 
