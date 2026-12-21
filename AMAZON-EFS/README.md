@@ -47,7 +47,7 @@ The main objective is to verify shared storage functionality by creating files o
 - Configure EFS mount targets in the required Availability Zones.
 - Attach the appropriate EFS security group.
 
-### Step 6: Mount EFS to All EC2 Instances
+### Step 5: Mount EFS to All EC2 Instances
 Create a mount directory on each server.
 
 Mount the EFS file system using its DNS name.
@@ -66,7 +66,7 @@ sudo mount -t nfs4 -o nfsvers=4.1 \
 ```
 
 
-### Step 7: Create Files on EC2 Instances
+### Step 6: Create Files on EC2 Instances
 
 On EC2 Instance 1:
 
@@ -105,7 +105,7 @@ Verified from all instances
 <img width="831" height="379" alt="4" src="https://github.com/user-attachments/assets/a43f1fdc-e7f2-4603-8a1e-be97c1748bb0" />
 
 
-### Step 8: Verify Shared Storage
+### Step 7: Verify Shared Storage
 - Create files from EC2 Instance 1.
 - Check the same files from EC2 Instance 2.
 - Check the same files from EC2 Instance 3.
