@@ -102,4 +102,4 @@ aws configure
 
 🏷️ **Tags**
 
-#AWS #AWSKMS #EC2 #VPC #CloudSecurity #Encryption #IAM #AWSCLI #DevOps #CloudComputing
+#**AWS** #**AWSKMS** #**EC2** #**VPC** #**CloudSecurity** #**Encryption** #**IAM** #**AWSCLI** #**DevOps** #**CloudComputing**
