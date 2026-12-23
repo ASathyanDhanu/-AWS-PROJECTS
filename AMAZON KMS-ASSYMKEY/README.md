@@ -34,7 +34,7 @@ A hands-on AWS security project demonstrating asymmetric encryption and decrypti
 
 💻 **Quick CLI Reference**
 
-bash
+
 # 1. Download the Public Key
 
 aws kms get-public-key
