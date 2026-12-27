@@ -55,4 +55,4 @@ A simple AWS project demonstrating path-based routing using an Application Load 
 
 🏷️** Tags**
 
-**#AWS #AWSKMS #EC2 #VPC #CloudSecurity #Encryption #IAM #AWSCLI #DevOps #CloudComputing**
+**#AWS #AWSALB #EC2 #VPC #CloudSecurity #Encryption #ASG #TG #LT #CloudComputing**
